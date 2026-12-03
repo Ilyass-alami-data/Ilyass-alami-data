@@ -57,6 +57,16 @@ Former civil engineer (**École Marocaine d'Ingénieur**) specializing in **Data
 
 ---
 
+## More Public Projects
+
+| Project | Focus |
+| :--- | :--- |
+| [**World_Demographics_Analytics**](https://github.com/Ilyass-alami-data/World_Demographics_Analytics) | World Factbook ETL, SQLite star schema, SQL window functions & analytical visualizations |
+| [**France_Fuel_Prices_ETL**](https://github.com/Ilyass-alami-data/France_Fuel_Prices_ETL) | French Open Data fuel prices API pipeline with pagination, retries & decoupled analytical SQL |
+| [**Stock_Market_Incremental_ETL**](https://github.com/Ilyass-alami-data/Stock_Market_Incremental_ETL) | Incremental Alpha Vantage stock market ETL with watermark loading, rate-limit handling & financial reporting |
+
+---
+
 ## Let's Connect
 
 - **LinkedIn:** [ahmed-iliass-alami-marrouni](https://www.linkedin.com/in/ahmed-iliass-alami-marrouni)
