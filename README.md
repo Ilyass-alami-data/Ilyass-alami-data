@@ -44,6 +44,8 @@ Former civil engineer (**École Marocaine d'Ingénieur**) specializing in **Data
 ![Microsoft Azure](https://img.shields.io/badge/Microsoft%20Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+**Cloud:** Microsoft Azure (Azure Data Factory, Azure SQL Database, Azure Blob Storage), used in the BCE_Belgium_ETL pipeline.
+
 ---
 
 ## Featured Projects
