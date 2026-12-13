@@ -16,7 +16,7 @@ Based in Morocco · Open to **Freelance (Remote)** & **Data Roles in Europe (Lux
 
 ## About Me
 
-Former civil engineer (**École Marocaine d'Ingénierie, EMG**) specializing in **Data Engineering & Analytics**. I build reliable, reproducible data pipelines—from raw API/CSV ingestion and automated data quality gates to star-schema data warehouses and executive Power BI dashboards.
+Former civil engineer (**École Marocaine d'Ingénierie (EMG)**) specializing in **Data Engineering & Analytics**. I build reliable, reproducible data pipelines—from raw API/CSV ingestion and automated data quality gates to star-schema data warehouses and executive Power BI dashboards.
 
 - **What I build:** End-to-end Python & SQL ETL pipelines, dbt transformation models with automated tests, containerized workflows (Docker & Airflow), and interactive Power BI reports.
 - **Available for:** Freelance data cleaning, Python/SQL automation, ETL pipelines, and Power BI dashboards, as well as full-time Data Engineer / Data Analyst / Analytics Engineer opportunities.
