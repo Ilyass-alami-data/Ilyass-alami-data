@@ -19,7 +19,6 @@ Based in Morocco · Open to **Freelance (Remote)** & **Data Roles in Europe (Lux
 Former civil engineer (**École Marocaine d'Ingénieur**) specializing in **Data Engineering & Analytics**. I build reliable, reproducible data pipelines—from raw API/CSV ingestion and automated data quality gates to star-schema data warehouses and executive Power BI dashboards.
 
 - **What I build:** End-to-end Python & SQL ETL pipelines, dbt transformation models with automated tests, containerized workflows (Docker & Airflow), and interactive Power BI reports.
-- **Currently building:** Large-scale Belgian business registry ETL (`BCE_Belgium_ETL` — 44M+ rows chunked ingestion, PostgreSQL, dbt).
 - **Available for:** Freelance data cleaning, Python/SQL automation, ETL pipelines, and Power BI dashboards, as well as full-time Data Engineer / Data Analyst / Analytics Engineer opportunities.
 
 ---
@@ -51,6 +50,7 @@ Former civil engineer (**École Marocaine d'Ingénieur**) specializing in **Data
 
 | Project | Focus | Stack | Key Highlights |
 | :--- | :--- | :--- | :--- |
+| [**BCE_Belgium_ETL**](https://github.com/Ilyass-alami-data/BCE_Belgium_ETL) | Belgian Business Registry ETL & BI | Python, PostgreSQL, dbt, Docker, Airflow, Azure (Blob, SQL, Data Factory), Power BI | End-to-end ETL on **44.17M raw rows** filtered to **13,824 Brussels enterprises**, star schema, **8 dbt tests**, Azure Data Factory & Power BI report |
 | [**Online_Retail_ETL**](https://github.com/Ilyass-alami-data/Online_Retail_ETL) | E-commerce Data Warehouse & BI | Python, PostgreSQL, dbt, Docker, Airflow, Azure, Power BI | End-to-end ETL on **541K transactions**, star schema, **19 dbt tests**, and executive Power BI dashboard |
 | [**DVF_Cote_Azur**](https://github.com/Ilyass-alami-data/DVF_Cote_Azur) | Real Estate API Pipeline & BI | Python, SQLite, dbt, Docker, Airflow, Azure, Power BI | French Riviera property transactions JSON API ingestion, star schema, automated quality checks & dashboard |
 | [**KYC_Data_Quality_Pipeline**](https://github.com/Ilyass-alami-data/KYC_Data_Quality_Pipeline) | Data Quality & Quarantine (DLQ) | Python, SQLite, REST API | Automated SIREN validation on the French company API, dead-letter quarantine, retry orchestrator & SQL audit report |
